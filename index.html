@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeuse Saint-Valentin Sara ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Georgia", serif;
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      color: #3a0b1d;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: 50px auto;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 45px;
+      border-radius: 30px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    }
+
+    h1 {
+      font-size: 2.6em;
+      color: #c2185b;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 1.4em;
+      font-weight: normal;
+      margin-bottom: 25px;
+      color: #880e4f;
+    }
+
+    p {
+      font-size: 1.15em;
+      line-height: 1.9;
+      margin-bottom: 18px;
+    }
+
+    /* Coeur animé */
+    .heart {
+      font-size: 3.2em;
+      margin: 25px 0;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    /* Galerie Photo */
+    .gallery-title {
+      margin-top: 35px;
+      font-size: 1.5em;
+      color: #ad1457;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 25px 0;
+    }
+
+    .gallery img {
+      width: 190px;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 22px;
+      border: 4px solid #ffb6c1;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      transition: 0.35s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08);
+    }
+
+    /* Message final */
+    .footer {
+      margin-top: 30px;
+      font-size: 1.3em;
+      font-weight: bold;
+      color: #c2185b;
+    }
+
+    .signature {
+      margin-top: 15px;
+      font-style: italic;
+      font-size: 1.2em;
+    }
+
+    /* Bouton */
+    button {
+      margin-top: 30px;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 35px;
+      background: #c2185b;
+      color: white;
+      font-size: 1.05em;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    button:hover {
+      background: #880e4f;
+      transform: scale(1.05);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>❤️ Joyeuse Saint-Valentin Sara ❤️</h1>
+    <h2>Un message rien que pour toi…</h2>
+
+    <div class="heart">💘</div>
+
+    <p>Sara…</p>
+
+    <p>
+      Aujourd’hui, je ne voulais pas juste t’offrir un cadeau.  
+      Je voulais t’offrir un moment.
+    </p>
+
+    <p>
+      Un instant où tu comprends à quel point tu comptes pour moi.
+    </p>
+
+    <p>
+      Depuis que tu es entrée dans ma vie,  
+      tout a pris une autre couleur.  
+      Ton sourire est devenu mon endroit préféré,  
+      et ta présence… mon calme dans le bruit du monde.
+    </p>
+
+    <p>
+      Ce QR code n’est qu’une porte…  
+      Derrière, il y a quelque chose de plus grand :  
+      mon affection, mon attention,  
+      et l’envie de te rendre heureuse.
+    </p>
+
+    <p>
+      Merci d’être toi.  
+      Merci d’être Sara.
+    </p>
+
+    <!-- Galerie Photos -->
+    <h2 class="gallery-title">📸 Nos plus beaux souvenirs</h2>
+
+    <div class="gallery">
+      <img src="photo1.jpg" alt="Souvenir 1">
+      <img src="photo2.jpg" alt="Souvenir 2">
+      <img src="photo3.jpg" alt="Souvenir 3">
+    </div>
+
+    <p class="footer">
+      ✨ Toi + Moi = Infini ✨
+    </p>
+
+    <p class="signature">
+      Je t’aime ❤️
+    </p>
+
+    <button onclick="alert('Sara, tu es mon plus beau cadeau ❤️')">
+      Clique ici 💝
+    </button>
+
+  </div>
+
+</body>
+</html>
